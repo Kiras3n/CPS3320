@@ -1,0 +1,3 @@
+# Main program uses only Python standard library.
+# Optional for chart output:
+matplotlib>=3.5

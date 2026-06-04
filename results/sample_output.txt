@@ -1,0 +1,37 @@
+AI Fitness Diet & Snack Optimizer
+================================
+Dataset source: USDA FoodData Central Foundation Foods, April 2026 CSV
+Nutrition values: per 100 g of food
+
+Goal: lose fat
+Training: strength
+Diet: omnivore
+Craving: savory
+
+Personal Fitness Analysis
+BMI: 22.9 (healthy range)
+Estimated BMR: 1694 kcal/day
+Estimated maintenance calories: 2625 kcal/day
+Goal calorie target: 2125 kcal/day
+Suggested protein target: 112 g/day
+
+Top Recommendations
+1. Chicken Breast, Cooked
+   Category: meal
+   Calories: 166 kcal | Protein: 32.1 g | Carbs: 0 g | Fat: 3.2 g
+   USDA FDC ID: 331960
+   Why: lower calories, high protein, moderate fat, supports strength training, matches savory craving
+
+2. Beef Tenderloin Roast, Cooked
+   Category: meal
+   Calories: 176 kcal | Protein: 27.7 g | Carbs: 0 g | Fat: 6.4 g
+   USDA FDC ID: 334897
+   Why: lower calories, high protein, moderate fat, supports strength training, matches savory craving
+
+3. Sockeye Salmon, Raw
+   Category: meal
+   Calories: 136.2 kcal | Protein: 22.3 g | Carbs: 0 g | Fat: 4.9 g
+   USDA FDC ID: 2684440
+   Why: lower calories, high protein, moderate fat, supports strength training, matches savory craving
+
+Recommendation history saved to results/history.csv

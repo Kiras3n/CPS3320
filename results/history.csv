@@ -1,0 +1,19 @@
+timestamp,goal,training,diet,craving,bmi,calorie_target,protein_target,food,fdc_id,calories,protein,score
+2026-06-01 14:18:10,lose fat,strength,omnivore,savory,22.9,2125,112,"Chicken Breast, Cooked",331960,166.0,32.1,66
+2026-06-01 14:18:10,lose fat,strength,omnivore,savory,22.9,2125,112,"Beef Tenderloin Roast, Cooked",334897,176.0,27.7,66
+2026-06-01 14:18:10,lose fat,strength,omnivore,savory,22.9,2125,112,"Sockeye Salmon, Raw",2684440,136.2,22.3,66
+2026-06-01 14:17:16,lose fat,cardio,any,any,23.7,1944,120,"Chicken Breast, Cooked",331960,166.0,32.1,48
+2026-06-01 14:17:16,lose fat,cardio,any,any,23.7,1944,120,"Beef Tenderloin Roast, Cooked",334897,176.0,27.7,48
+2026-06-01 14:17:16,lose fat,cardio,any,any,23.7,1944,120,"Sockeye Salmon, Raw",2684440,136.2,22.3,48
+2026-06-01 14:20:36,lose fat,strength,omnivore,savory,22.9,2125,112,"Chicken Breast, Cooked",331960,166.0,32.1,66
+2026-06-01 14:20:36,lose fat,strength,omnivore,savory,22.9,2125,112,"Beef Tenderloin Roast, Cooked",334897,176.0,27.7,66
+2026-06-01 14:20:36,lose fat,strength,omnivore,savory,22.9,2125,112,"Sockeye Salmon, Raw",2684440,136.2,22.3,66
+2026-06-01 14:57:28,lose fat,strength,omnivore,savory,22.9,2125,112,"Chicken Breast, Cooked",331960,166.0,32.1,66
+2026-06-01 14:57:28,lose fat,strength,omnivore,savory,22.9,2125,112,"Beef Tenderloin Roast, Cooked",334897,176.0,27.7,66
+2026-06-01 14:57:28,lose fat,strength,omnivore,savory,22.9,2125,112,"Sockeye Salmon, Raw",2684440,136.2,22.3,66
+2026-06-01 15:05:11,lose fat,rest day,any,any,17.3,1533,80,"Chicken Breast, Cooked",331960,166.0,32.1,56
+2026-06-01 15:05:11,lose fat,rest day,any,any,17.3,1533,80,"Beef Tenderloin Roast, Cooked",334897,176.0,27.7,56
+2026-06-01 15:05:11,lose fat,rest day,any,any,17.3,1533,80,"Sockeye Salmon, Raw",2684440,136.2,22.3,56
+2026-06-01 15:07:08,maintain,rest day,any,any,15.6,1580,48,"Ground Turkey 93% Lean, Cooked",330869,220.0,27.1,40
+2026-06-01 15:07:08,maintain,rest day,any,any,15.6,1580,48,"Hummus, Commercial",321358,229.0,7.3,38
+2026-06-01 15:07:08,maintain,rest day,any,any,15.6,1580,48,Whole Eggs,748967,148.0,12.4,36

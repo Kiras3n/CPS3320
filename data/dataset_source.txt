@@ -1,0 +1,30 @@
+Dataset Source
+==============
+
+Official source:
+USDA FoodData Central
+https://fdc.nal.usda.gov/
+
+Downloaded from:
+USDA FoodData Central Downloadable Data
+https://fdc.nal.usda.gov/download-datasets/
+
+Release used:
+Foundation Foods, April 2026 CSV
+
+Files used from the USDA download:
+- food.csv
+- food_nutrient.csv
+- nutrient.csv
+
+Nutrients selected:
+- Energy in kcal
+- Protein in g
+- Carbohydrate by difference in g
+- Total lipid (fat) in g
+
+Notes:
+- Values in data/foods.csv are USDA values per 100 g of food.
+- Each row includes the USDA FDC ID and a FoodData Central source URL.
+- The project columns category, tags, and diet were added for recommendation logic.
+- USDA FoodData Central states that its data are public domain / CC0 and asks users to list FoodData Central as the source.

@@ -1,0 +1,48 @@
+CPS 3320 Project 1 Submission Checklist
+=======================================
+
+Project title:
+AI-Powered Fitness Diet & Snack Optimizer
+
+Submission format:
+- ZIP file: AI_Fitness_Project.zip
+- Main folder: ai_fitness/
+
+Code:
+- main.py
+- requirements.txt
+- Code is organized with functions, a FoodItem class, CSV file reading, input validation, exception handling, BMI/BMR/TDEE calculations, and a menu-driven interface.
+
+Dataset:
+- data/foods.csv
+- data/dataset_source.txt
+- Official source: USDA FoodData Central Foundation Foods, April 2026 CSV
+- USDA download page: https://fdc.nal.usda.gov/download-datasets/
+- Each dataset row includes a USDA FDC ID and source URL.
+
+Results:
+- results/sample_output.txt
+- results/history.csv
+- Program output shows BMI analysis, calorie/protein targets, recommendations, nutrition values, USDA FDC IDs, scores, and explanation reasons.
+
+Report:
+- docs/AI_Fitness_Report.pdf
+- 2 pages
+- Includes problem description, methodology, tools/libraries, official dataset source, results, challenges, conclusion, and future improvements.
+
+Proposal:
+- docs/AI_Fitness_Project_Proposal.docx
+
+Presentation slides:
+- slides/AI_Fitness_Presentation.pptx
+- 11 slides
+- Covers overview, approach, code/data structure, demo result, conclusion, and future improvements.
+
+README:
+- README.md
+- Includes project description, installation/run instructions, dataset usage, and output explanation.
+
+Final verification:
+- main.py compiles successfully.
+- The program runs from the extracted ZIP package.
+- The ZIP includes all final submission components required by the Project-1 instructions.
